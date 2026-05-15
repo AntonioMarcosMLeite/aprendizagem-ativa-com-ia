@@ -1,203 +1,257 @@
-````markdown
+```html
 <h1 align="center">📚 Caderno Temático — Engenharia de Prompts com NotebookLM</h1>
 
 <p align="center">
   Projeto desenvolvido utilizando Inteligência Artificial como ferramenta de aprendizagem ativa.
 </p>
 
----
+<hr>
 
-## 📌 Sobre o Projeto
+<h2>📌 Sobre o Projeto</h2>
 
+<p>
 Este projeto foi desenvolvido como parte do desafio prático da DIO com foco no uso da Inteligência Artificial como ferramenta de aprendizagem ativa.
+</p>
 
+<p>
 O objetivo foi utilizar o NotebookLM para construir um ambiente inteligente de estudos sobre Engenharia de Prompts aplicada à IA Generativa.
+</p>
 
----
+<hr>
 
-## 🎯 Objetivos de Estudo
+<h2>🎯 Objetivos de Estudo</h2>
 
-- Entender os fundamentos da Engenharia de Prompts;
-- Aprender técnicas para melhorar respostas de IA;
-- Desenvolver habilidades de aprendizagem ativa utilizando IA;
-- Criar um mini guia reutilizável para estudos futuros;
-- Documentar dificuldades e melhorias durante interação com IA.
+<ul>
+  <li>Entender os fundamentos da Engenharia de Prompts;</li>
+  <li>Aprender técnicas para melhorar respostas de IA;</li>
+  <li>Desenvolver habilidades de aprendizagem ativa utilizando IA;</li>
+  <li>Criar um mini guia reutilizável para estudos futuros;</li>
+  <li>Documentar dificuldades e melhorias durante interação com IA.</li>
+</ul>
 
----
+<hr>
 
-## 📖 Fontes Utilizadas
+<h2>📖 Fontes Utilizadas</h2>
 
-- [Prompt Engineering Guide](https://www.promptingguide.ai/pt)
+<ul>
+  <li>
+    <a href="https://www.promptingguide.ai/pt" target="_blank">
+      Prompt Engineering Guide
+    </a>
+  </li>
 
-- [Google AI Prompting Essentials](https://www.cloudskillsboost.google/course_templates/976)
+  <li>
+    <a href="https://www.cloudskillsboost.google/course_templates/976" target="_blank">
+      Google AI Prompting Essentials
+    </a>
+  </li>
 
-- [OpenAI Prompt Engineering Guide](https://platform.openai.com/docs/guides/prompt-engineering)
+  <li>
+    <a href="https://platform.openai.com/docs/guides/prompt-engineering" target="_blank">
+      OpenAI Prompt Engineering Guide
+    </a>
+  </li>
 
-- [Microsoft Learn AI Skills](https://learn.microsoft.com/pt-br/training/paths/generative-ai-fundamentals/)
+  <li>
+    <a href="https://learn.microsoft.com/pt-br/training/paths/generative-ai-fundamentals/" target="_blank">
+      Microsoft Learn AI Skills
+    </a>
+  </li>
 
-- [DeepLearning.AI + OpenAI](https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/)
+  <li>
+    <a href="https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/" target="_blank">
+      DeepLearning.AI + OpenAI
+    </a>
+  </li>
+</ul>
 
----
+<hr>
 
-## 🧠 Engenharia de Prompts — Testes Realizados
+<h2>🧠 Engenharia de Prompts — Testes Realizados</h2>
 
-### 📌 Prompt 1 — Resumo Inteligente
+<h3>📌 Prompt 1 — Resumo Inteligente</h3>
 
-```txt
+<pre>
 Explique Engenharia de Prompts de forma simples para iniciantes.
-```
+</pre>
 
-### Problema Encontrado
-Resposta superficial.
+<p><strong>Problema:</strong> resposta superficial.</p>
 
-### Ajuste Realizado
-
-```txt
+<pre>
 Explique Engenharia de Prompts de forma simples para iniciantes, utilizando exemplos práticos e analogias do cotidiano.
-```
+</pre>
 
-### Resultado Obtido
+<p><strong>Resultado:</strong></p>
 
-- Respostas mais didáticas;
-- Melhor compreensão;
-- Maior profundidade.
+<ul>
+  <li>Respostas mais didáticas;</li>
+  <li>Melhor compreensão;</li>
+  <li>Maior profundidade.</li>
+</ul>
 
----
+<hr>
 
-### 📌 Prompt 2 — Aprendizagem Ativa
+<h3>📌 Prompt 2 — Aprendizagem Ativa</h3>
 
-```txt
+<pre>
 Crie perguntas de revisão sobre Engenharia de Prompts.
-```
+</pre>
 
-### Problema Encontrado
-Perguntas muito genéricas.
+<p><strong>Dificuldade Encontrada:</strong> perguntas muito genéricas.</p>
 
-### Ajuste Realizado
-
-```txt
+<pre>
 Crie 10 perguntas de revisão em níveis fácil, médio e difícil sobre Engenharia de Prompts.
-```
+</pre>
 
-### Resultado Obtido
-Conteúdo mais organizado e profundo.
+<p><strong>Resultado:</strong> conteúdo mais organizado e profundo.</p>
 
----
+<hr>
 
-### 📌 Prompt 3 — Glossário
+<h3>📌 Prompt 3 — Glossário</h3>
 
-```txt
+<pre>
 Liste os principais termos relacionados à Engenharia de Prompts.
-```
+</pre>
 
-### Problema Encontrado
-Faltaram exemplos práticos.
+<p><strong>Problema:</strong> faltaram exemplos práticos.</p>
 
-### Ajuste Realizado
-
-```txt
+<pre>
 Liste os principais termos relacionados à Engenharia de Prompts e explique cada um com exemplos reais.
-```
+</pre>
 
----
+<hr>
 
-## ⚠️ Dificuldades Encontradas
+<h2>⚠️ Dificuldades Encontradas</h2>
 
-- Respostas muito genéricas;
-- Excesso de informações irrelevantes;
-- Necessidade de especificar contexto;
-- Dificuldade em obter respostas técnicas;
-- Necessidade de dividir prompts grandes.
+<ul>
+  <li>Respostas muito genéricas;</li>
+  <li>Excesso de informações irrelevantes;</li>
+  <li>Necessidade de especificar contexto;</li>
+  <li>Dificuldade em obter respostas técnicas;</li>
+  <li>Necessidade de dividir prompts grandes.</li>
+</ul>
 
----
+<hr>
 
-## 📘 Mini Guia de Estudos
+<h2>📘 Mini Guia de Estudos</h2>
 
-### ✅ O que é Engenharia de Prompts?
+<h3>✅ O que é Engenharia de Prompts?</h3>
 
+<p>
 É a prática de criar instruções eficientes para modelos de IA generativa produzirem respostas mais precisas e úteis.
+</p>
 
----
+<hr>
 
-## ✅ Principais Técnicas
+<h3>✅ Principais Técnicas</h3>
 
-### 🔹 Zero-Shot Prompt
-A IA responde sem exemplos prévios.
+<h4>🔹 Zero-Shot Prompt</h4>
+<p>A IA responde sem exemplos prévios.</p>
 
-### 🔹 Few-Shot Prompt
-A IA recebe exemplos antes da resposta.
+<h4>🔹 Few-Shot Prompt</h4>
+<p>A IA recebe exemplos antes da resposta.</p>
 
-### 🔹 Chain of Thought
-Estimula raciocínio passo a passo.
+<h4>🔹 Chain of Thought</h4>
+<p>Estimula raciocínio passo a passo.</p>
 
-### 🔹 Role Prompting
+<h4>🔹 Role Prompting</h4>
 
-```txt
+<pre>
 Atue como um especialista em segurança da informação.
-```
+</pre>
 
----
+<hr>
 
-## 📚 Glossário
+<h2>📚 Glossário</h2>
 
-| Termo | Significado |
-|---|---|
-| LLM | Large Language Model |
-| Prompt | Instrução enviada para IA |
-| Token | Unidade de processamento textual |
-| Context Window | Limite de memória da IA |
-| Hallucination | Resposta incorreta gerada pela IA |
+<table>
+  <tr>
+    <th>Termo</th>
+    <th>Significado</th>
+  </tr>
 
----
+  <tr>
+    <td>LLM</td>
+    <td>Large Language Model</td>
+  </tr>
 
-## 🚀 Prompts Reutilizáveis
+  <tr>
+    <td>Prompt</td>
+    <td>Instrução enviada para IA</td>
+  </tr>
 
-### 📌 Prompt para Resumos
+  <tr>
+    <td>Token</td>
+    <td>Unidade de processamento textual</td>
+  </tr>
 
-```txt
+  <tr>
+    <td>Context Window</td>
+    <td>Limite de memória da IA</td>
+  </tr>
+
+  <tr>
+    <td>Hallucination</td>
+    <td>Resposta incorreta gerada pela IA</td>
+  </tr>
+</table>
+
+<hr>
+
+<h2>🚀 Prompts Reutilizáveis</h2>
+
+<h3>📌 Prompt para Resumos</h3>
+
+<pre>
 Resuma este conteúdo em tópicos organizados para estudo.
-```
+</pre>
 
-### 📌 Prompt para Revisão
+<h3>📌 Prompt para Revisão</h3>
 
-```txt
+<pre>
 Crie perguntas e respostas sobre este conteúdo em níveis fácil, médio e difícil.
-```
+</pre>
 
-### 📌 Prompt para Explicação Técnica
+<h3>📌 Prompt para Explicação Técnica</h3>
 
-```txt
+<pre>
 Explique este tema de forma técnica, com exemplos práticos e analogias.
-```
+</pre>
 
-### 📌 Prompt para Fixação
+<h3>📌 Prompt para Fixação</h3>
 
-```txt
+<pre>
 Crie um mapa mental textual sobre este conteúdo.
-```
+</pre>
 
----
+<hr>
 
-## 🛠️ Ferramentas Utilizadas
+<h2>🛠️ Ferramentas Utilizadas</h2>
 
-- NotebookLM
-- ChatGPT
-- GitHub
-- Markdown
+<ul>
+  <li>NotebookLM</li>
+  <li>ChatGPT</li>
+  <li>GitHub</li>
+  <li>Markdown</li>
+</ul>
 
----
+<hr>
 
-## 📌 Conclusão
+<h2>📌 Conclusão</h2>
 
+<p>
 Este projeto demonstrou como a IA pode ser utilizada como ferramenta de aprendizagem ativa, permitindo organizar informações, criar materiais inteligentes de revisão e desenvolver pensamento crítico através da Engenharia de Prompts.
+</p>
 
----
+<hr>
 
-## 🚀 Autor
+<h2>🚀 Autor</h2>
 
+<p>
 Desenvolvido para o desafio prático da DIO utilizando NotebookLM e IA Generativa.
+</p>
 
 <p align="center">
-⭐ Se gostou do projeto, deixe uma estrela no repositório!
+  ⭐ Se gostou do projeto, deixe uma estrela no repositório!
 </p>
-````
+```
